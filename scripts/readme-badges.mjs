@@ -68,6 +68,7 @@ const README = {
     recordsAnchor: '#榜单记录',
     trendshiftDailyBadgeTitle: 'Trendshift 官方成就 · TypeScript 日榜',
     topicRankingTitle: 'GitHub 主题榜 · 按 Star 排序',
+    topicFirstPlacesCaption: '多个同声传译相关主题榜单第一',
     featuredNote: 'Trendshift 官方成就置顶。',
     officialRecord: '官方成就',
     period: { daily: '日榜', weekly: '周榜', monthly: '月榜' },
@@ -83,6 +84,7 @@ const README = {
     recordsAnchor: '#rankings',
     trendshiftDailyBadgeTitle: 'Official Trendshift achievement · TypeScript daily',
     topicRankingTitle: 'GitHub Topics · Ranked by stars',
+    topicFirstPlacesCaption: 'No. 1 in multiple GitHub topics for simultaneous translation',
     featuredNote: 'The official Trendshift achievement appears first.',
     officialRecord: 'Official achievement',
     period: { daily: 'daily', weekly: 'weekly', monthly: 'monthly' },
@@ -238,9 +240,10 @@ function heroBlock(lang, trending, topics) {
   const lines = [t.generated];
   if (trending) lines.push('<p align="center">', `  ${trending}`, '</p>');
   if (topics.length) {
+    const caption = topics.length > 1 ? t.topicFirstPlacesCaption : t.topicRankingTitle;
     lines.push('<p align="center">', ...topics.map((badge) => `  ${badge}`),
       '  <br />',
-      `  <sub><a href="${t.recordsAnchor}">${t.topicRankingTitle}</a></sub>`, '</p>');
+      `  <sub><a href="${t.recordsAnchor}">${caption}</a></sub>`, '</p>');
   }
   return lines.join('\n');
 }

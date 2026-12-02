@@ -17,7 +17,7 @@
   <a href="https://github.com/topics/real-time-translation?o=desc&amp;s=stars"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/topic-real-time-translation-en-dark.svg" /><img src="docs/assets/badges/topic-real-time-translation-en.svg" alt="Real-Time Translation · #1 · GitHub Topics · Ranked by stars" width="158" height="44" /></picture></a>
   <a href="https://github.com/topics/speech-to-speech-translation?o=desc&amp;s=stars"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/topic-speech-to-speech-translation-en-dark.svg" /><img src="docs/assets/badges/topic-speech-to-speech-translation-en.svg" alt="Speech-to-Speech Translation · #1 · GitHub Topics · Ranked by stars" width="158" height="44" /></picture></a>
   <br />
-  <sub><a href="#rankings">GitHub Topics · Ranked by stars</a></sub>
+  <sub><a href="#rankings">No. 1 in multiple GitHub topics for simultaneous translation</a></sub>
 </p>
 <!-- rankings:hero:end -->
 

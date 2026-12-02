@@ -19,7 +19,7 @@
   <a href="https://github.com/topics/real-time-translation?o=desc&amp;s=stars"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/topic-real-time-translation-zh-dark.svg" /><img src="docs/assets/badges/topic-real-time-translation-zh.svg" alt="实时翻译 · #1 · GitHub 主题榜 · 按 Star 排序" width="145" height="44" /></picture></a>
   <a href="https://github.com/topics/speech-to-speech-translation?o=desc&amp;s=stars"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/topic-speech-to-speech-translation-zh-dark.svg" /><img src="docs/assets/badges/topic-speech-to-speech-translation-zh.svg" alt="语音到语音翻译 · #1 · GitHub 主题榜 · 按 Star 排序" width="145" height="44" /></picture></a>
   <br />
-  <sub><a href="#榜单记录">GitHub 主题榜 · 按 Star 排序</a></sub>
+  <sub><a href="#榜单记录">多个同声传译相关主题榜单第一</a></sub>
 </p>
 <!-- rankings:hero:end -->
 
