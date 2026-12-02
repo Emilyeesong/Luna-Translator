@@ -40,7 +40,7 @@
 
 ## Speak, translate, listen
 
-*in Real-time, one voice, every language.*
+*In Real-time, one voice, every language.*
 
 Follow a talk in another language, present an idea to listeners who speak different languages, or take turns in a face-to-face conversation. Luna Translator provides source captions, translated text and speech, then saves the session for replay and sharing.
 

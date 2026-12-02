@@ -42,7 +42,7 @@
 
 ## 边说，边译，边听
 
-*in Real-time, one voice, every language.*
+*In Real-time, one voice, every language.*
 
 听一场外语分享，向不同语言的听众介绍想法，或与面前的人轮流交谈——Luna Translator 将输入语音转换为原文字幕、目标语言译文与译音，并保留会话，方便之后回听和分享。
 
