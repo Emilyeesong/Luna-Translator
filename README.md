@@ -11,7 +11,7 @@
 <!-- rankings:hero:start -->
 <!-- 由 scripts/readme-badges.mjs 生成，请修改 docs/rankings.json 后重新运行 -->
 <p align="center">
-  <a href="https://trendshift.io/?language=TypeScript"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/trending-dark.svg" /><img src="docs/assets/badges/trending.svg" alt="TypeScript Daily Peak · TRENDSHIFT SNAPSHOT · NOV 27, 2026 · #1" width="320" height="55" /></picture></a>
+  <a href="https://trendshift.io/repositories/379533#achievements"><img src="https://trendshift.io/api/badge/trendshift/repositories/379533/daily?language=TypeScript" alt="Trendshift 官方成就 · TypeScript 日榜" width="260" height="55" /></a>
   <a href="#榜单记录"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/topics-dark.svg" /><img src="docs/assets/badges/topics.svg" alt="#1 in 4 GitHub topics by stars" width="320" height="55" /></picture></a>
 </p>
 <!-- rankings:hero:end -->
@@ -261,10 +261,9 @@ python3 scripts/check-public-content.py
 
 ### Trendshift 官方成就
 
-徽章随 Trendshift 的成就记录更新。下方榜单记录汇总 Luna 已核验的实时榜单历史最佳名次与 GitHub 主题排名。
+2026 年 11 月 29 日，Luna 在 Trendshift TypeScript 日榜获得第 1 名。官方徽章随 Trendshift 的成就记录更新。下方榜单记录汇总 Luna 已核验的实时榜单历史最佳名次与 GitHub 主题排名。
 
 <p>
-  <a href="https://trendshift.io/repositories/379533#achievements"><img src="https://trendshift.io/api/badge/trendshift/repositories/379533/daily?language=TypeScript" alt="Trendshift 官方成就：TypeScript 日榜" width="250" /></a>
   <a href="https://trendshift.io/repositories/379533#achievements"><img src="https://trendshift.io/api/badge/trendshift/repositories/379533/daily" alt="Trendshift 官方成就：全语言日榜" width="250" /></a>
   <a href="https://trendshift.io/repositories/379533#achievements"><img src="https://trendshift.io/api/badge/trendshift/repositories/379533/weekly?language=TypeScript" alt="Trendshift 官方成就：TypeScript 周榜" width="250" /></a>
 </p>

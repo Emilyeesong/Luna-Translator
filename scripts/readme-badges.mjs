@@ -61,6 +61,7 @@ const README = {
   zh: {
     file: 'README.md',
     recordsAnchor: '#榜单记录',
+    trendshiftDailyBadgeTitle: 'Trendshift 官方成就 · TypeScript 日榜',
     period: { daily: '日榜', weekly: '周榜', monthly: '月榜' },
     all: '全语言',
     head: '| 名次 | 获得时间（UTC） | 徽章 | 说明 |',
@@ -72,6 +73,7 @@ const README = {
   en: {
     file: 'README.en.md',
     recordsAnchor: '#rankings',
+    trendshiftDailyBadgeTitle: 'Official Trendshift achievement · TypeScript daily',
     period: { daily: 'daily', weekly: 'weekly', monthly: 'monthly' },
     all: 'all languages',
     head: '| Rank | Achieved (UTC) | Badge | Notes |',
@@ -204,7 +206,9 @@ function heroBlock(lang, data, cards) {
   const lines = [README[lang].generated, '<p align="center">'];
   const id = data.trendshift?.repositoryId;
   if (id) {
-    lines.push(`  <a href="https://trendshift.io/repositories/${id}"><img src="https://trendshift.io/api/badge/repositories/${id}" alt="${esc(data.repo)} | Trendshift" width="250" height="55" /></a>`);
+    const achievementsUrl = `https://trendshift.io/repositories/${id}#achievements`;
+    const badgeUrl = `https://trendshift.io/api/badge/trendshift/repositories/${id}/daily?language=TypeScript`;
+    lines.push(`  <a href="${achievementsUrl}"><img src="${badgeUrl}" alt="${esc(README[lang].trendshiftDailyBadgeTitle)}" width="260" height="55" /></a>`);
   }
   for (const c of cards) {
     lines.push(`  ${linkedCard(`${ASSETS}/${c.file}`, c.title, c.width, HERO_CARD.height, c.link(lang))}`);

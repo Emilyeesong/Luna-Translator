@@ -17,7 +17,7 @@ node scripts/readme-badges.mjs --check   # 只检查是否需要重新生成（C
 
 | 位置 | 显示规则 |
 |---|---|
-| 左卡 · 趋势榜 | 填了 `trendshift.repositoryId` 时，换成 Trendshift 官方卡片，由 Trendshift 自动更新。没填时从 `trending` 里挑一条名次最好的画成自绘卡片：名次数字越小越优先；名次相同时，月榜优先于周榜，周榜优先于日榜，全语言优先于单一语言，日期新的优先。某一条加上 `"featured": true` 就固定显示它。 |
+| 左卡 · 趋势榜 | 填了 `trendshift.repositoryId` 时，显示由 Trendshift 更新的 TypeScript 日榜官方徽章。没填时从 `trending` 选择名次最好的成绩展示。名次相同时，依次优先展示月榜、周榜、日榜，再按全语言优先、日期从新到旧排序。某一条加上 `"featured": true` 就固定显示它。 |
 | 右卡 · 主题榜 | 有 2 个及以上主题排第 1 时，显示「#1 in N GitHub Topics」，点击跳到榜单记录表。只有 1 个主题第 1 时，显示该主题名，点击进入按 Star 排序的主题页。没有主题第 1 时，显示最好的前 3 名。前 3 名都没有就不显示这张卡。 |
 | 榜单记录表 | 每个榜单显示一条已核验的历史最佳成绩，含名次、获得时间、可点击徽章和说明。依次按名次、全站榜优先、获得时间从新到旧排序。全站榜指全语言趋势榜，各语言榜和 GitHub 主题榜分别统计。 |
 
@@ -32,7 +32,7 @@ node scripts/readme-badges.mjs --check   # 只检查是否需要重新生成（C
 | GitHub 主题榜（按 Star） | 本地监控导入或 `refresh` | 使用主题页按 Star 排序后的结果。新加的主题可以补上 `name.zh`。 |
 | GitHub Trending 日榜 / 周榜 | 本地监控导入或 `refresh` | `refresh` 检查全语言和 `trendingLanguages` 配置中的语言，也支持月榜。 |
 | Trendshift 日榜 / 周榜 | 本地监控导入或手工登记 | 从监控导入公开榜页的核验结果。手工登记时在 `recordHistory` 添加成绩。首屏趋势卡的候选成绩由 `trending` 提供。 |
-| Trendshift 官方卡片 | 一次性设置 | 在 Trendshift 打开 Luna 的仓库页，把地址 `trendshift.io/repositories/<编号>` 里的数字填进 `trendshift.repositoryId`。 |
+| Trendshift 官方徽章 | 一次性设置 | 在 Trendshift 成就页确认 TypeScript 日榜徽章可用后，把地址 `trendshift.io/repositories/<编号>` 里的数字填进 `trendshift.repositoryId`。 |
 
 `recordHistory` 中的条目示例
 
